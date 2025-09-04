@@ -1,0 +1,16 @@
+.footerBody{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 3rem;
+}
+
+.foter{
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.foterWha{
+    font-family: 'Raleway', sans-serif;
+}

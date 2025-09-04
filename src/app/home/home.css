@@ -1,0 +1,55 @@
+.bodyNav{
+    width: 100%;
+    height: 200px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.1), 0 6px 20px 0 rgba(0, 0, 0, 0.01);
+}
+
+.logoBody{
+    width: 200px;
+    height: auto;
+    margin-left: 15px;
+}
+
+.navMenu{
+    display: flex;
+    justify-content: end;
+    width: 85%;
+    margin: 20px;
+    align-self: center;
+}
+
+.subMenu{
+    margin: 10px;
+}
+
+@media (max-width: 767px) {
+    .logoBody{
+        display: flex;
+        width: 200px;
+        height: auto;
+        margin-left: 15px;
+        justify-self: center;
+    }
+
+    .bodyNav{
+        width: 100%;
+        height: 300px;
+        background-color: rgb(255, 255, 255);
+        display: block;
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.1), 0 6px 20px 0 rgba(0, 0, 0, 0.01);
+    }
+
+    .subMenu{
+        justify-content: center;
+        display: flex;
+    }
+
+    .navMenu{
+        display: flex;
+        justify-content: center;
+        width:auto;
+        margin: 20px;
+    }
+}
